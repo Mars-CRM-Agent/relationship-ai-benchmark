@@ -6,6 +6,9 @@ Open, code-graded benchmarks of how AI answer engines handle the facts behind a 
 
 Maintained by MarsDataAI (https://marsdata.ai).
 
+- Results page: https://marsdata.ai/zh-CN/benchmarks/background-check (Markdown: https://marsdata.ai/zh-CN/benchmarks/background-check.md)
+- Dataset on Hugging Face: https://huggingface.co/datasets/MarsDataAI/relationship-ai-benchmark
+
 ## Track 1 · Background check (背景查证) · version 1.0
 
 - **Dataset:** 200 Simplified Chinese questions frozen on 2026-12-14, about listed companies and their disclosed officers in mainland China (100) and listed companies and their founders or CEOs in the US and Europe (100). Public companies and public figures only; no private individuals.
