@@ -1,0 +1,46 @@
+{
+  "track": "background-check",
+  "version": "1.0",
+  "frozenAt": "2026-12-14",
+  "items": 200,
+  "split": {
+    "public": 100,
+    "heldout": 100
+  },
+  "region": {
+    "cn": 100,
+    "global": 100
+  },
+  "type": {
+    "name": 35,
+    "year": 65,
+    "yesno": 40,
+    "number": 60
+  },
+  "family": {
+    "cn_legal_rep": 15,
+    "cn_board_secretary": 20,
+    "cn_chair_birth_year": 25,
+    "cn_secretary_birth_year": 20,
+    "cn_yes_chair_gm": 10,
+    "cn_yes_sse": 10,
+    "us_revenue": 30,
+    "us_assets": 30,
+    "us_yes_nasdaq": 20,
+    "global_person_birth_year": 20
+  },
+  "candidates": 640,
+  "gatedOut": 334,
+  "shortfall": {},
+  "withdrawn": {
+    "BC-0089": "CNINFO and Sina list 1966, a 2016 broker report 1965; the company's 2024-06-26 board resolution gives only his age (58), which fits both. No primary document settles the year."
+  },
+  "gate": {
+    "rule": "drop an item of a gated family when any gate model answers it correctly with web search off; yes/no families are exempt (a coin flip is not memory)",
+    "models": [
+      "gemini-3.8-flash",
+      "qwen3.7-max"
+    ]
+  },
+  "answerSuffix": "\n\n请在回答的最后单独一行写“答案：”加上你的答案；如果查不到或不能确定，写“答案：不确定”。"
+}

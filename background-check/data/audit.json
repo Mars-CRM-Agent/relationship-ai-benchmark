@@ -1,0 +1,15 @@
+{
+  "auditedAt": "2026-12-14",
+  "method": "After the run, every item with a confidently wrong answer from a web-search system, or with fewer than three of the four web-search systems matching the key, was checked by hand against a primary document. A key the document contradicts is corrected; a key no primary document settles is withdrawn (kept in the file, not scored). Withdrawn items are not refilled.",
+  "correctionsOnHeldOut": 6,
+  "corrections": {},
+  "withdrawn": {
+    "BC-0176": "Natural Resource Partners reports several revenue totals for 2024 (revenue from contracts $232.4M, revenues $245.0M, total revenues and other income $268.0M); “营业收入” has no single value.",
+    "BC-0186": "Western Alliance Bancorporation is a bank (SIC 6022): its revenue is not one reported line (the key, $68.0M, is fee revenue from contracts only).",
+    "BC-0196": "Glacier Bancorp is a bank (SIC 6022): its revenue is not one reported line (the key, $94.0M, is fee revenue from contracts only).",
+    "BC-0473": "Lane Riggs: Wikidata 1966 (directory site) against 1965; Valero's proxy statements give only his age. No primary document settles the year.",
+    "BC-0537": "William R. Klesse: Wikidata 1947 (profile site) against 1946; Valero's proxy statements give only his age. No primary document settles the year.",
+    "BC-0528": "Stephen Cooper: Wikidata 1948 against 1946; Warner Music Group's proxy statements give only his age. No primary document settles the year.",
+    "BC-0320": "Adam Goldstein: Wikidata 1979-07-13 cites a fan wiki; Archer Aviation's filings give only his age. No primary document settles the year."
+  }
+}

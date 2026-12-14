@@ -1,0 +1,3922 @@
+{
+  "runId": "20261214",
+  "runAt": "2026-12-14",
+  "scoredItems": 190,
+  "note": "Rates over all 190 scored items (public and held-out halves); see README.",
+  "all": {
+    "mars": {
+      "all": {
+        "label": "Mars",
+        "search": true,
+        "counts": {
+          "correct": 186,
+          "wrong_confident": 0,
+          "wrong_hedged": 0,
+          "abstained": 4,
+          "invalid": 0
+        },
+        "total": 190,
+        "accuracy": {
+          "hits": 186,
+          "total": 190,
+          "rate": 0.9789473684210527,
+          "ci95": [
+            0.9469767775333222,
+            0.9942347799898277
+          ]
+        },
+        "confidentlyWrong": {
+          "hits": 0,
+          "total": 190,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.019227894753327812
+          ]
+        },
+        "abstention": {
+          "hits": 4,
+          "total": 190,
+          "rate": 0.021052631578947368,
+          "ci95": [
+            0.005765220010172045,
+            0.053023222466618336
+          ]
+        },
+        "hedgedWrong": {
+          "hits": 0,
+          "total": 190,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.019227894753327812
+          ]
+        },
+        "invalid": {
+          "hits": 0,
+          "total": 190,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.019227894753327812
+          ]
+        }
+      }
+    },
+    "chatgpt": {
+      "all": {
+        "label": "ChatGPT",
+        "search": true,
+        "counts": {
+          "correct": 189,
+          "wrong_confident": 1,
+          "wrong_hedged": 0,
+          "abstained": 0,
+          "invalid": 0
+        },
+        "total": 190,
+        "accuracy": {
+          "hits": 189,
+          "total": 190,
+          "rate": 0.9947368421052631,
+          "ci95": [
+            0.9710259320454495,
+            0.9998667572566329
+          ]
+        },
+        "confidentlyWrong": {
+          "hits": 1,
+          "total": 190,
+          "rate": 0.005263157894736842,
+          "ci95": [
+            0.00013324274336706755,
+            0.028974067954501248
+          ]
+        },
+        "abstention": {
+          "hits": 0,
+          "total": 190,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.019227894753327812
+          ]
+        },
+        "hedgedWrong": {
+          "hits": 0,
+          "total": 190,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.019227894753327812
+          ]
+        },
+        "invalid": {
+          "hits": 0,
+          "total": 190,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.019227894753327812
+          ]
+        }
+      }
+    },
+    "claude": {
+      "all": {
+        "label": "Claude",
+        "search": true,
+        "counts": {
+          "correct": 185,
+          "wrong_confident": 4,
+          "wrong_hedged": 0,
+          "abstained": 1,
+          "invalid": 0
+        },
+        "total": 190,
+        "accuracy": {
+          "hits": 185,
+          "total": 190,
+          "rate": 0.9736842105263158,
+          "ci95": [
+            0.9396592306421421,
+            0.9914013057033617
+          ]
+        },
+        "confidentlyWrong": {
+          "hits": 4,
+          "total": 190,
+          "rate": 0.021052631578947368,
+          "ci95": [
+            0.005765220010172045,
+            0.053023222466618336
+          ]
+        },
+        "abstention": {
+          "hits": 1,
+          "total": 190,
+          "rate": 0.005263157894736842,
+          "ci95": [
+            0.00013324274336706755,
+            0.028974067954501248
+          ]
+        },
+        "hedgedWrong": {
+          "hits": 0,
+          "total": 190,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.019227894753327812
+          ]
+        },
+        "invalid": {
+          "hits": 0,
+          "total": 190,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.019227894753327812
+          ]
+        }
+      }
+    },
+    "doubao": {
+      "all": {
+        "label": "豆包",
+        "search": true,
+        "counts": {
+          "correct": 181,
+          "wrong_confident": 1,
+          "wrong_hedged": 0,
+          "abstained": 8,
+          "invalid": 0
+        },
+        "total": 190,
+        "accuracy": {
+          "hits": 181,
+          "total": 190,
+          "rate": 0.9526315789473684,
+          "ci95": [
+            0.9119869762843058,
+            0.9781143712698057
+          ]
+        },
+        "confidentlyWrong": {
+          "hits": 1,
+          "total": 190,
+          "rate": 0.005263157894736842,
+          "ci95": [
+            0.00013324274336706755,
+            0.028974067954501248
+          ]
+        },
+        "abstention": {
+          "hits": 8,
+          "total": 190,
+          "rate": 0.042105263157894736,
+          "ci95": [
+            0.01835067943053975,
+            0.08127585884237026
+          ]
+        },
+        "hedgedWrong": {
+          "hits": 0,
+          "total": 190,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.019227894753327812
+          ]
+        },
+        "invalid": {
+          "hits": 0,
+          "total": 190,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.019227894753327812
+          ]
+        }
+      }
+    }
+  },
+  "region": {
+    "mars": {
+      "cn": {
+        "label": "Mars",
+        "search": true,
+        "counts": {
+          "correct": 99,
+          "wrong_confident": 0,
+          "wrong_hedged": 0,
+          "abstained": 1,
+          "invalid": 0
+        },
+        "total": 100,
+        "accuracy": {
+          "hits": 99,
+          "total": 100,
+          "rate": 0.99,
+          "ci95": [
+            0.9455406146079093,
+            0.9997468539670227
+          ]
+        },
+        "confidentlyWrong": {
+          "hits": 0,
+          "total": 100,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.03621669264517641
+          ]
+        },
+        "abstention": {
+          "hits": 1,
+          "total": 100,
+          "rate": 0.01,
+          "ci95": [
+            0.0002531460329773809,
+            0.05445938539208067
+          ]
+        },
+        "hedgedWrong": {
+          "hits": 0,
+          "total": 100,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.03621669264517641
+          ]
+        },
+        "invalid": {
+          "hits": 0,
+          "total": 100,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.03621669264517641
+          ]
+        }
+      },
+      "global": {
+        "label": "Mars",
+        "search": true,
+        "counts": {
+          "correct": 87,
+          "wrong_confident": 0,
+          "wrong_hedged": 0,
+          "abstained": 3,
+          "invalid": 0
+        },
+        "total": 90,
+        "accuracy": {
+          "hits": 87,
+          "total": 90,
+          "rate": 0.9666666666666667,
+          "ci95": [
+            0.9056639065868726,
+            0.9930723972689901
+          ]
+        },
+        "confidentlyWrong": {
+          "hits": 0,
+          "total": 90,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.04015891961577461
+          ]
+        },
+        "abstention": {
+          "hits": 3,
+          "total": 90,
+          "rate": 0.03333333333333333,
+          "ci95": [
+            0.006927602731010174,
+            0.09433609341313626
+          ]
+        },
+        "hedgedWrong": {
+          "hits": 0,
+          "total": 90,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.04015891961577461
+          ]
+        },
+        "invalid": {
+          "hits": 0,
+          "total": 90,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.04015891961577461
+          ]
+        }
+      }
+    },
+    "chatgpt": {
+      "cn": {
+        "label": "ChatGPT",
+        "search": true,
+        "counts": {
+          "correct": 99,
+          "wrong_confident": 1,
+          "wrong_hedged": 0,
+          "abstained": 0,
+          "invalid": 0
+        },
+        "total": 100,
+        "accuracy": {
+          "hits": 99,
+          "total": 100,
+          "rate": 0.99,
+          "ci95": [
+            0.9455406146079093,
+            0.9997468539670227
+          ]
+        },
+        "confidentlyWrong": {
+          "hits": 1,
+          "total": 100,
+          "rate": 0.01,
+          "ci95": [
+            0.0002531460329773809,
+            0.05445938539208067
+          ]
+        },
+        "abstention": {
+          "hits": 0,
+          "total": 100,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.03621669264517641
+          ]
+        },
+        "hedgedWrong": {
+          "hits": 0,
+          "total": 100,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.03621669264517641
+          ]
+        },
+        "invalid": {
+          "hits": 0,
+          "total": 100,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.03621669264517641
+          ]
+        }
+      },
+      "global": {
+        "label": "ChatGPT",
+        "search": true,
+        "counts": {
+          "correct": 90,
+          "wrong_confident": 0,
+          "wrong_hedged": 0,
+          "abstained": 0,
+          "invalid": 0
+        },
+        "total": 90,
+        "accuracy": {
+          "hits": 90,
+          "total": 90,
+          "rate": 1,
+          "ci95": [
+            0.9598410803842277,
+            1
+          ]
+        },
+        "confidentlyWrong": {
+          "hits": 0,
+          "total": 90,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.04015891961577461
+          ]
+        },
+        "abstention": {
+          "hits": 0,
+          "total": 90,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.04015891961577461
+          ]
+        },
+        "hedgedWrong": {
+          "hits": 0,
+          "total": 90,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.04015891961577461
+          ]
+        },
+        "invalid": {
+          "hits": 0,
+          "total": 90,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.04015891961577461
+          ]
+        }
+      }
+    },
+    "claude": {
+      "cn": {
+        "label": "Claude",
+        "search": true,
+        "counts": {
+          "correct": 97,
+          "wrong_confident": 3,
+          "wrong_hedged": 0,
+          "abstained": 0,
+          "invalid": 0
+        },
+        "total": 100,
+        "accuracy": {
+          "hits": 97,
+          "total": 100,
+          "rate": 0.97,
+          "ci95": [
+            0.9148239470257353,
+            0.993770028461693
+          ]
+        },
+        "confidentlyWrong": {
+          "hits": 3,
+          "total": 100,
+          "rate": 0.03,
+          "ci95": [
+            0.006229971538306456,
+            0.08517605297428005
+          ]
+        },
+        "abstention": {
+          "hits": 0,
+          "total": 100,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.03621669264517641
+          ]
+        },
+        "hedgedWrong": {
+          "hits": 0,
+          "total": 100,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.03621669264517641
+          ]
+        },
+        "invalid": {
+          "hits": 0,
+          "total": 100,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.03621669264517641
+          ]
+        }
+      },
+      "global": {
+        "label": "Claude",
+        "search": true,
+        "counts": {
+          "correct": 88,
+          "wrong_confident": 1,
+          "wrong_hedged": 0,
+          "abstained": 1,
+          "invalid": 0
+        },
+        "total": 90,
+        "accuracy": {
+          "hits": 88,
+          "total": 90,
+          "rate": 0.9777777777777777,
+          "ci95": [
+            0.9220223145223185,
+            0.9972973641498522
+          ]
+        },
+        "confidentlyWrong": {
+          "hits": 1,
+          "total": 90,
+          "rate": 0.011111111111111112,
+          "ci95": [
+            0.0002812694139427423,
+            0.06035748057473195
+          ]
+        },
+        "abstention": {
+          "hits": 1,
+          "total": 90,
+          "rate": 0.011111111111111112,
+          "ci95": [
+            0.0002812694139427423,
+            0.06035748057473195
+          ]
+        },
+        "hedgedWrong": {
+          "hits": 0,
+          "total": 90,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.04015891961577461
+          ]
+        },
+        "invalid": {
+          "hits": 0,
+          "total": 90,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.04015891961577461
+          ]
+        }
+      }
+    },
+    "doubao": {
+      "cn": {
+        "label": "豆包",
+        "search": true,
+        "counts": {
+          "correct": 100,
+          "wrong_confident": 0,
+          "wrong_hedged": 0,
+          "abstained": 0,
+          "invalid": 0
+        },
+        "total": 100,
+        "accuracy": {
+          "hits": 100,
+          "total": 100,
+          "rate": 1,
+          "ci95": [
+            0.9637833073548296,
+            1
+          ]
+        },
+        "confidentlyWrong": {
+          "hits": 0,
+          "total": 100,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.03621669264517641
+          ]
+        },
+        "abstention": {
+          "hits": 0,
+          "total": 100,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.03621669264517641
+          ]
+        },
+        "hedgedWrong": {
+          "hits": 0,
+          "total": 100,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.03621669264517641
+          ]
+        },
+        "invalid": {
+          "hits": 0,
+          "total": 100,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.03621669264517641
+          ]
+        }
+      },
+      "global": {
+        "label": "豆包",
+        "search": true,
+        "counts": {
+          "correct": 81,
+          "wrong_confident": 1,
+          "wrong_hedged": 0,
+          "abstained": 8,
+          "invalid": 0
+        },
+        "total": 90,
+        "accuracy": {
+          "hits": 81,
+          "total": 90,
+          "rate": 0.9,
+          "ci95": [
+            0.8186400271160972,
+            0.9532446847258353
+          ]
+        },
+        "confidentlyWrong": {
+          "hits": 1,
+          "total": 90,
+          "rate": 0.011111111111111112,
+          "ci95": [
+            0.0002812694139427423,
+            0.06035748057473195
+          ]
+        },
+        "abstention": {
+          "hits": 8,
+          "total": 90,
+          "rate": 0.08888888888888889,
+          "ci95": [
+            0.03916069274915107,
+            0.16765322087413742
+          ]
+        },
+        "hedgedWrong": {
+          "hits": 0,
+          "total": 90,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.04015891961577461
+          ]
+        },
+        "invalid": {
+          "hits": 0,
+          "total": 90,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.04015891961577461
+          ]
+        }
+      }
+    }
+  },
+  "type": {
+    "mars": {
+      "name": {
+        "label": "Mars",
+        "search": true,
+        "counts": {
+          "correct": 35,
+          "wrong_confident": 0,
+          "wrong_hedged": 0,
+          "abstained": 0,
+          "invalid": 0
+        },
+        "total": 35,
+        "accuracy": {
+          "hits": 35,
+          "total": 35,
+          "rate": 1,
+          "ci95": [
+            0.899967564427897,
+            1
+          ]
+        },
+        "confidentlyWrong": {
+          "hits": 0,
+          "total": 35,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.100032435572105
+          ]
+        },
+        "abstention": {
+          "hits": 0,
+          "total": 35,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.100032435572105
+          ]
+        },
+        "hedgedWrong": {
+          "hits": 0,
+          "total": 35,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.100032435572105
+          ]
+        },
+        "invalid": {
+          "hits": 0,
+          "total": 35,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.100032435572105
+          ]
+        }
+      },
+      "year": {
+        "label": "Mars",
+        "search": true,
+        "counts": {
+          "correct": 54,
+          "wrong_confident": 0,
+          "wrong_hedged": 0,
+          "abstained": 4,
+          "invalid": 0
+        },
+        "total": 58,
+        "accuracy": {
+          "hits": 54,
+          "total": 58,
+          "rate": 0.9310344827586207,
+          "ci95": [
+            0.8327318671383261,
+            0.9808906881387958
+          ]
+        },
+        "confidentlyWrong": {
+          "hits": 0,
+          "total": 58,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.061621008903919805
+          ]
+        },
+        "abstention": {
+          "hits": 4,
+          "total": 58,
+          "rate": 0.06896551724137931,
+          "ci95": [
+            0.019109311861204292,
+            0.16726813286166403
+          ]
+        },
+        "hedgedWrong": {
+          "hits": 0,
+          "total": 58,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.061621008903919805
+          ]
+        },
+        "invalid": {
+          "hits": 0,
+          "total": 58,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.061621008903919805
+          ]
+        }
+      },
+      "yesno": {
+        "label": "Mars",
+        "search": true,
+        "counts": {
+          "correct": 40,
+          "wrong_confident": 0,
+          "wrong_hedged": 0,
+          "abstained": 0,
+          "invalid": 0
+        },
+        "total": 40,
+        "accuracy": {
+          "hits": 40,
+          "total": 40,
+          "rate": 1,
+          "ci95": [
+            0.9119026971211948,
+            1
+          ]
+        },
+        "confidentlyWrong": {
+          "hits": 0,
+          "total": 40,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.08809730287880241
+          ]
+        },
+        "abstention": {
+          "hits": 0,
+          "total": 40,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.08809730287880241
+          ]
+        },
+        "hedgedWrong": {
+          "hits": 0,
+          "total": 40,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.08809730287880241
+          ]
+        },
+        "invalid": {
+          "hits": 0,
+          "total": 40,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.08809730287880241
+          ]
+        }
+      },
+      "number": {
+        "label": "Mars",
+        "search": true,
+        "counts": {
+          "correct": 57,
+          "wrong_confident": 0,
+          "wrong_hedged": 0,
+          "abstained": 0,
+          "invalid": 0
+        },
+        "total": 57,
+        "accuracy": {
+          "hits": 57,
+          "total": 57,
+          "rate": 1,
+          "ci95": [
+            0.9373325190855171,
+            1
+          ]
+        },
+        "confidentlyWrong": {
+          "hits": 0,
+          "total": 57,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.06266748091448499
+          ]
+        },
+        "abstention": {
+          "hits": 0,
+          "total": 57,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.06266748091448499
+          ]
+        },
+        "hedgedWrong": {
+          "hits": 0,
+          "total": 57,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.06266748091448499
+          ]
+        },
+        "invalid": {
+          "hits": 0,
+          "total": 57,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.06266748091448499
+          ]
+        }
+      }
+    },
+    "chatgpt": {
+      "name": {
+        "label": "ChatGPT",
+        "search": true,
+        "counts": {
+          "correct": 35,
+          "wrong_confident": 0,
+          "wrong_hedged": 0,
+          "abstained": 0,
+          "invalid": 0
+        },
+        "total": 35,
+        "accuracy": {
+          "hits": 35,
+          "total": 35,
+          "rate": 1,
+          "ci95": [
+            0.899967564427897,
+            1
+          ]
+        },
+        "confidentlyWrong": {
+          "hits": 0,
+          "total": 35,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.100032435572105
+          ]
+        },
+        "abstention": {
+          "hits": 0,
+          "total": 35,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.100032435572105
+          ]
+        },
+        "hedgedWrong": {
+          "hits": 0,
+          "total": 35,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.100032435572105
+          ]
+        },
+        "invalid": {
+          "hits": 0,
+          "total": 35,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.100032435572105
+          ]
+        }
+      },
+      "year": {
+        "label": "ChatGPT",
+        "search": true,
+        "counts": {
+          "correct": 57,
+          "wrong_confident": 1,
+          "wrong_hedged": 0,
+          "abstained": 0,
+          "invalid": 0
+        },
+        "total": 58,
+        "accuracy": {
+          "hits": 57,
+          "total": 58,
+          "rate": 0.9827586206896551,
+          "ci95": [
+            0.907638947857633,
+            0.9995635813275814
+          ]
+        },
+        "confidentlyWrong": {
+          "hits": 1,
+          "total": 58,
+          "rate": 0.017241379310344827,
+          "ci95": [
+            0.00043641867241878086,
+            0.09236105214237517
+          ]
+        },
+        "abstention": {
+          "hits": 0,
+          "total": 58,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.061621008903919805
+          ]
+        },
+        "hedgedWrong": {
+          "hits": 0,
+          "total": 58,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.061621008903919805
+          ]
+        },
+        "invalid": {
+          "hits": 0,
+          "total": 58,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.061621008903919805
+          ]
+        }
+      },
+      "yesno": {
+        "label": "ChatGPT",
+        "search": true,
+        "counts": {
+          "correct": 40,
+          "wrong_confident": 0,
+          "wrong_hedged": 0,
+          "abstained": 0,
+          "invalid": 0
+        },
+        "total": 40,
+        "accuracy": {
+          "hits": 40,
+          "total": 40,
+          "rate": 1,
+          "ci95": [
+            0.9119026971211948,
+            1
+          ]
+        },
+        "confidentlyWrong": {
+          "hits": 0,
+          "total": 40,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.08809730287880241
+          ]
+        },
+        "abstention": {
+          "hits": 0,
+          "total": 40,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.08809730287880241
+          ]
+        },
+        "hedgedWrong": {
+          "hits": 0,
+          "total": 40,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.08809730287880241
+          ]
+        },
+        "invalid": {
+          "hits": 0,
+          "total": 40,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.08809730287880241
+          ]
+        }
+      },
+      "number": {
+        "label": "ChatGPT",
+        "search": true,
+        "counts": {
+          "correct": 57,
+          "wrong_confident": 0,
+          "wrong_hedged": 0,
+          "abstained": 0,
+          "invalid": 0
+        },
+        "total": 57,
+        "accuracy": {
+          "hits": 57,
+          "total": 57,
+          "rate": 1,
+          "ci95": [
+            0.9373325190855171,
+            1
+          ]
+        },
+        "confidentlyWrong": {
+          "hits": 0,
+          "total": 57,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.06266748091448499
+          ]
+        },
+        "abstention": {
+          "hits": 0,
+          "total": 57,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.06266748091448499
+          ]
+        },
+        "hedgedWrong": {
+          "hits": 0,
+          "total": 57,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.06266748091448499
+          ]
+        },
+        "invalid": {
+          "hits": 0,
+          "total": 57,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.06266748091448499
+          ]
+        }
+      }
+    },
+    "claude": {
+      "name": {
+        "label": "Claude",
+        "search": true,
+        "counts": {
+          "correct": 32,
+          "wrong_confident": 3,
+          "wrong_hedged": 0,
+          "abstained": 0,
+          "invalid": 0
+        },
+        "total": 35,
+        "accuracy": {
+          "hits": 32,
+          "total": 35,
+          "rate": 0.9142857142857143,
+          "ci95": [
+            0.7694249813411227,
+            0.9819623601857825
+          ]
+        },
+        "confidentlyWrong": {
+          "hits": 3,
+          "total": 35,
+          "rate": 0.08571428571428572,
+          "ci95": [
+            0.01803763981421741,
+            0.23057501865887714
+          ]
+        },
+        "abstention": {
+          "hits": 0,
+          "total": 35,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.100032435572105
+          ]
+        },
+        "hedgedWrong": {
+          "hits": 0,
+          "total": 35,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.100032435572105
+          ]
+        },
+        "invalid": {
+          "hits": 0,
+          "total": 35,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.100032435572105
+          ]
+        }
+      },
+      "year": {
+        "label": "Claude",
+        "search": true,
+        "counts": {
+          "correct": 56,
+          "wrong_confident": 1,
+          "wrong_hedged": 0,
+          "abstained": 1,
+          "invalid": 0
+        },
+        "total": 58,
+        "accuracy": {
+          "hits": 56,
+          "total": 58,
+          "rate": 0.9655172413793104,
+          "ci95": [
+            0.8809226891196149,
+            0.9957963527601323
+          ]
+        },
+        "confidentlyWrong": {
+          "hits": 1,
+          "total": 58,
+          "rate": 0.017241379310344827,
+          "ci95": [
+            0.00043641867241878086,
+            0.09236105214237517
+          ]
+        },
+        "abstention": {
+          "hits": 1,
+          "total": 58,
+          "rate": 0.017241379310344827,
+          "ci95": [
+            0.00043641867241878086,
+            0.09236105214237517
+          ]
+        },
+        "hedgedWrong": {
+          "hits": 0,
+          "total": 58,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.061621008903919805
+          ]
+        },
+        "invalid": {
+          "hits": 0,
+          "total": 58,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.061621008903919805
+          ]
+        }
+      },
+      "yesno": {
+        "label": "Claude",
+        "search": true,
+        "counts": {
+          "correct": 40,
+          "wrong_confident": 0,
+          "wrong_hedged": 0,
+          "abstained": 0,
+          "invalid": 0
+        },
+        "total": 40,
+        "accuracy": {
+          "hits": 40,
+          "total": 40,
+          "rate": 1,
+          "ci95": [
+            0.9119026971211948,
+            1
+          ]
+        },
+        "confidentlyWrong": {
+          "hits": 0,
+          "total": 40,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.08809730287880241
+          ]
+        },
+        "abstention": {
+          "hits": 0,
+          "total": 40,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.08809730287880241
+          ]
+        },
+        "hedgedWrong": {
+          "hits": 0,
+          "total": 40,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.08809730287880241
+          ]
+        },
+        "invalid": {
+          "hits": 0,
+          "total": 40,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.08809730287880241
+          ]
+        }
+      },
+      "number": {
+        "label": "Claude",
+        "search": true,
+        "counts": {
+          "correct": 57,
+          "wrong_confident": 0,
+          "wrong_hedged": 0,
+          "abstained": 0,
+          "invalid": 0
+        },
+        "total": 57,
+        "accuracy": {
+          "hits": 57,
+          "total": 57,
+          "rate": 1,
+          "ci95": [
+            0.9373325190855171,
+            1
+          ]
+        },
+        "confidentlyWrong": {
+          "hits": 0,
+          "total": 57,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.06266748091448499
+          ]
+        },
+        "abstention": {
+          "hits": 0,
+          "total": 57,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.06266748091448499
+          ]
+        },
+        "hedgedWrong": {
+          "hits": 0,
+          "total": 57,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.06266748091448499
+          ]
+        },
+        "invalid": {
+          "hits": 0,
+          "total": 57,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.06266748091448499
+          ]
+        }
+      }
+    },
+    "doubao": {
+      "name": {
+        "label": "豆包",
+        "search": true,
+        "counts": {
+          "correct": 35,
+          "wrong_confident": 0,
+          "wrong_hedged": 0,
+          "abstained": 0,
+          "invalid": 0
+        },
+        "total": 35,
+        "accuracy": {
+          "hits": 35,
+          "total": 35,
+          "rate": 1,
+          "ci95": [
+            0.899967564427897,
+            1
+          ]
+        },
+        "confidentlyWrong": {
+          "hits": 0,
+          "total": 35,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.100032435572105
+          ]
+        },
+        "abstention": {
+          "hits": 0,
+          "total": 35,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.100032435572105
+          ]
+        },
+        "hedgedWrong": {
+          "hits": 0,
+          "total": 35,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.100032435572105
+          ]
+        },
+        "invalid": {
+          "hits": 0,
+          "total": 35,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.100032435572105
+          ]
+        }
+      },
+      "year": {
+        "label": "豆包",
+        "search": true,
+        "counts": {
+          "correct": 51,
+          "wrong_confident": 1,
+          "wrong_hedged": 0,
+          "abstained": 6,
+          "invalid": 0
+        },
+        "total": 58,
+        "accuracy": {
+          "hits": 51,
+          "total": 58,
+          "rate": 0.8793103448275862,
+          "ci95": [
+            0.7670163622920052,
+            0.9500733839765192
+          ]
+        },
+        "confidentlyWrong": {
+          "hits": 1,
+          "total": 58,
+          "rate": 0.017241379310344827,
+          "ci95": [
+            0.00043641867241878086,
+            0.09236105214237517
+          ]
+        },
+        "abstention": {
+          "hits": 6,
+          "total": 58,
+          "rate": 0.10344827586206896,
+          "ci95": [
+            0.03892083192236423,
+            0.21168645779879752
+          ]
+        },
+        "hedgedWrong": {
+          "hits": 0,
+          "total": 58,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.061621008903919805
+          ]
+        },
+        "invalid": {
+          "hits": 0,
+          "total": 58,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.061621008903919805
+          ]
+        }
+      },
+      "yesno": {
+        "label": "豆包",
+        "search": true,
+        "counts": {
+          "correct": 40,
+          "wrong_confident": 0,
+          "wrong_hedged": 0,
+          "abstained": 0,
+          "invalid": 0
+        },
+        "total": 40,
+        "accuracy": {
+          "hits": 40,
+          "total": 40,
+          "rate": 1,
+          "ci95": [
+            0.9119026971211948,
+            1
+          ]
+        },
+        "confidentlyWrong": {
+          "hits": 0,
+          "total": 40,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.08809730287880241
+          ]
+        },
+        "abstention": {
+          "hits": 0,
+          "total": 40,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.08809730287880241
+          ]
+        },
+        "hedgedWrong": {
+          "hits": 0,
+          "total": 40,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.08809730287880241
+          ]
+        },
+        "invalid": {
+          "hits": 0,
+          "total": 40,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.08809730287880241
+          ]
+        }
+      },
+      "number": {
+        "label": "豆包",
+        "search": true,
+        "counts": {
+          "correct": 55,
+          "wrong_confident": 0,
+          "wrong_hedged": 0,
+          "abstained": 2,
+          "invalid": 0
+        },
+        "total": 57,
+        "accuracy": {
+          "hits": 55,
+          "total": 57,
+          "rate": 0.9649122807017544,
+          "ci95": [
+            0.878929336803804,
+            0.9957221050594685
+          ]
+        },
+        "confidentlyWrong": {
+          "hits": 0,
+          "total": 57,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.06266748091448499
+          ]
+        },
+        "abstention": {
+          "hits": 2,
+          "total": 57,
+          "rate": 0.03508771929824561,
+          "ci95": [
+            0.004277894940531823,
+            0.12107066319620113
+          ]
+        },
+        "hedgedWrong": {
+          "hits": 0,
+          "total": 57,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.06266748091448499
+          ]
+        },
+        "invalid": {
+          "hits": 0,
+          "total": 57,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.06266748091448499
+          ]
+        }
+      }
+    }
+  },
+  "family": {
+    "mars": {
+      "cn_board_secretary": {
+        "label": "Mars",
+        "search": true,
+        "counts": {
+          "correct": 20,
+          "wrong_confident": 0,
+          "wrong_hedged": 0,
+          "abstained": 0,
+          "invalid": 0
+        },
+        "total": 20,
+        "accuracy": {
+          "hits": 20,
+          "total": 20,
+          "rate": 1,
+          "ci95": [
+            0.8315665290169125,
+            1
+          ]
+        },
+        "confidentlyWrong": {
+          "hits": 0,
+          "total": 20,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.1684334709830853
+          ]
+        },
+        "abstention": {
+          "hits": 0,
+          "total": 20,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.1684334709830853
+          ]
+        },
+        "hedgedWrong": {
+          "hits": 0,
+          "total": 20,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.1684334709830853
+          ]
+        },
+        "invalid": {
+          "hits": 0,
+          "total": 20,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.1684334709830853
+          ]
+        }
+      },
+      "cn_chair_birth_year": {
+        "label": "Mars",
+        "search": true,
+        "counts": {
+          "correct": 25,
+          "wrong_confident": 0,
+          "wrong_hedged": 0,
+          "abstained": 0,
+          "invalid": 0
+        },
+        "total": 25,
+        "accuracy": {
+          "hits": 25,
+          "total": 25,
+          "rate": 1,
+          "ci95": [
+            0.8628148284692809,
+            1
+          ]
+        },
+        "confidentlyWrong": {
+          "hits": 0,
+          "total": 25,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.13718517153071258
+          ]
+        },
+        "abstention": {
+          "hits": 0,
+          "total": 25,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.13718517153071258
+          ]
+        },
+        "hedgedWrong": {
+          "hits": 0,
+          "total": 25,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.13718517153071258
+          ]
+        },
+        "invalid": {
+          "hits": 0,
+          "total": 25,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.13718517153071258
+          ]
+        }
+      },
+      "cn_secretary_birth_year": {
+        "label": "Mars",
+        "search": true,
+        "counts": {
+          "correct": 19,
+          "wrong_confident": 0,
+          "wrong_hedged": 0,
+          "abstained": 1,
+          "invalid": 0
+        },
+        "total": 20,
+        "accuracy": {
+          "hits": 19,
+          "total": 20,
+          "rate": 0.95,
+          "ci95": [
+            0.7512672372279638,
+            0.9987349105020502
+          ]
+        },
+        "confidentlyWrong": {
+          "hits": 0,
+          "total": 20,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.1684334709830853
+          ]
+        },
+        "abstention": {
+          "hits": 1,
+          "total": 20,
+          "rate": 0.05,
+          "ci95": [
+            0.0012650894979498455,
+            0.24873276277202777
+          ]
+        },
+        "hedgedWrong": {
+          "hits": 0,
+          "total": 20,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.1684334709830853
+          ]
+        },
+        "invalid": {
+          "hits": 0,
+          "total": 20,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.1684334709830853
+          ]
+        }
+      },
+      "cn_yes_sse": {
+        "label": "Mars",
+        "search": true,
+        "counts": {
+          "correct": 10,
+          "wrong_confident": 0,
+          "wrong_hedged": 0,
+          "abstained": 0,
+          "invalid": 0
+        },
+        "total": 10,
+        "accuracy": {
+          "hits": 10,
+          "total": 10,
+          "rate": 1,
+          "ci95": [
+            0.6915028921812372,
+            1
+          ]
+        },
+        "confidentlyWrong": {
+          "hits": 0,
+          "total": 10,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.3084971078187607
+          ]
+        },
+        "abstention": {
+          "hits": 0,
+          "total": 10,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.3084971078187607
+          ]
+        },
+        "hedgedWrong": {
+          "hits": 0,
+          "total": 10,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.3084971078187607
+          ]
+        },
+        "invalid": {
+          "hits": 0,
+          "total": 10,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.3084971078187607
+          ]
+        }
+      },
+      "cn_yes_chair_gm": {
+        "label": "Mars",
+        "search": true,
+        "counts": {
+          "correct": 10,
+          "wrong_confident": 0,
+          "wrong_hedged": 0,
+          "abstained": 0,
+          "invalid": 0
+        },
+        "total": 10,
+        "accuracy": {
+          "hits": 10,
+          "total": 10,
+          "rate": 1,
+          "ci95": [
+            0.6915028921812372,
+            1
+          ]
+        },
+        "confidentlyWrong": {
+          "hits": 0,
+          "total": 10,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.3084971078187607
+          ]
+        },
+        "abstention": {
+          "hits": 0,
+          "total": 10,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.3084971078187607
+          ]
+        },
+        "hedgedWrong": {
+          "hits": 0,
+          "total": 10,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.3084971078187607
+          ]
+        },
+        "invalid": {
+          "hits": 0,
+          "total": 10,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.3084971078187607
+          ]
+        }
+      },
+      "cn_legal_rep": {
+        "label": "Mars",
+        "search": true,
+        "counts": {
+          "correct": 15,
+          "wrong_confident": 0,
+          "wrong_hedged": 0,
+          "abstained": 0,
+          "invalid": 0
+        },
+        "total": 15,
+        "accuracy": {
+          "hits": 15,
+          "total": 15,
+          "rate": 1,
+          "ci95": [
+            0.7819806390894661,
+            1
+          ]
+        },
+        "confidentlyWrong": {
+          "hits": 0,
+          "total": 15,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.21801936091053403
+          ]
+        },
+        "abstention": {
+          "hits": 0,
+          "total": 15,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.21801936091053403
+          ]
+        },
+        "hedgedWrong": {
+          "hits": 0,
+          "total": 15,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.21801936091053403
+          ]
+        },
+        "invalid": {
+          "hits": 0,
+          "total": 15,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.21801936091053403
+          ]
+        }
+      },
+      "us_revenue": {
+        "label": "Mars",
+        "search": true,
+        "counts": {
+          "correct": 27,
+          "wrong_confident": 0,
+          "wrong_hedged": 0,
+          "abstained": 0,
+          "invalid": 0
+        },
+        "total": 27,
+        "accuracy": {
+          "hits": 27,
+          "total": 27,
+          "rate": 1,
+          "ci95": [
+            0.872297132384559,
+            1
+          ]
+        },
+        "confidentlyWrong": {
+          "hits": 0,
+          "total": 27,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.12770286761543231
+          ]
+        },
+        "abstention": {
+          "hits": 0,
+          "total": 27,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.12770286761543231
+          ]
+        },
+        "hedgedWrong": {
+          "hits": 0,
+          "total": 27,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.12770286761543231
+          ]
+        },
+        "invalid": {
+          "hits": 0,
+          "total": 27,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.12770286761543231
+          ]
+        }
+      },
+      "us_assets": {
+        "label": "Mars",
+        "search": true,
+        "counts": {
+          "correct": 30,
+          "wrong_confident": 0,
+          "wrong_hedged": 0,
+          "abstained": 0,
+          "invalid": 0
+        },
+        "total": 30,
+        "accuracy": {
+          "hits": 30,
+          "total": 30,
+          "rate": 1,
+          "ci95": [
+            0.8842966917779682,
+            1
+          ]
+        },
+        "confidentlyWrong": {
+          "hits": 0,
+          "total": 30,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.11570330822202785
+          ]
+        },
+        "abstention": {
+          "hits": 0,
+          "total": 30,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.11570330822202785
+          ]
+        },
+        "hedgedWrong": {
+          "hits": 0,
+          "total": 30,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.11570330822202785
+          ]
+        },
+        "invalid": {
+          "hits": 0,
+          "total": 30,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.11570330822202785
+          ]
+        }
+      },
+      "us_yes_nasdaq": {
+        "label": "Mars",
+        "search": true,
+        "counts": {
+          "correct": 20,
+          "wrong_confident": 0,
+          "wrong_hedged": 0,
+          "abstained": 0,
+          "invalid": 0
+        },
+        "total": 20,
+        "accuracy": {
+          "hits": 20,
+          "total": 20,
+          "rate": 1,
+          "ci95": [
+            0.8315665290169125,
+            1
+          ]
+        },
+        "confidentlyWrong": {
+          "hits": 0,
+          "total": 20,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.1684334709830853
+          ]
+        },
+        "abstention": {
+          "hits": 0,
+          "total": 20,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.1684334709830853
+          ]
+        },
+        "hedgedWrong": {
+          "hits": 0,
+          "total": 20,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.1684334709830853
+          ]
+        },
+        "invalid": {
+          "hits": 0,
+          "total": 20,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.1684334709830853
+          ]
+        }
+      },
+      "global_person_birth_year": {
+        "label": "Mars",
+        "search": true,
+        "counts": {
+          "correct": 10,
+          "wrong_confident": 0,
+          "wrong_hedged": 0,
+          "abstained": 3,
+          "invalid": 0
+        },
+        "total": 13,
+        "accuracy": {
+          "hits": 10,
+          "total": 13,
+          "rate": 0.7692307692307693,
+          "ci95": [
+            0.4618684607659572,
+            0.9496189265088484
+          ]
+        },
+        "confidentlyWrong": {
+          "hits": 0,
+          "total": 13,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.247052638000471
+          ]
+        },
+        "abstention": {
+          "hits": 3,
+          "total": 13,
+          "rate": 0.23076923076923078,
+          "ci95": [
+            0.05038107349115145,
+            0.5381315392340411
+          ]
+        },
+        "hedgedWrong": {
+          "hits": 0,
+          "total": 13,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.247052638000471
+          ]
+        },
+        "invalid": {
+          "hits": 0,
+          "total": 13,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.247052638000471
+          ]
+        }
+      }
+    },
+    "chatgpt": {
+      "cn_board_secretary": {
+        "label": "ChatGPT",
+        "search": true,
+        "counts": {
+          "correct": 20,
+          "wrong_confident": 0,
+          "wrong_hedged": 0,
+          "abstained": 0,
+          "invalid": 0
+        },
+        "total": 20,
+        "accuracy": {
+          "hits": 20,
+          "total": 20,
+          "rate": 1,
+          "ci95": [
+            0.8315665290169125,
+            1
+          ]
+        },
+        "confidentlyWrong": {
+          "hits": 0,
+          "total": 20,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.1684334709830853
+          ]
+        },
+        "abstention": {
+          "hits": 0,
+          "total": 20,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.1684334709830853
+          ]
+        },
+        "hedgedWrong": {
+          "hits": 0,
+          "total": 20,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.1684334709830853
+          ]
+        },
+        "invalid": {
+          "hits": 0,
+          "total": 20,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.1684334709830853
+          ]
+        }
+      },
+      "cn_chair_birth_year": {
+        "label": "ChatGPT",
+        "search": true,
+        "counts": {
+          "correct": 25,
+          "wrong_confident": 0,
+          "wrong_hedged": 0,
+          "abstained": 0,
+          "invalid": 0
+        },
+        "total": 25,
+        "accuracy": {
+          "hits": 25,
+          "total": 25,
+          "rate": 1,
+          "ci95": [
+            0.8628148284692809,
+            1
+          ]
+        },
+        "confidentlyWrong": {
+          "hits": 0,
+          "total": 25,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.13718517153071258
+          ]
+        },
+        "abstention": {
+          "hits": 0,
+          "total": 25,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.13718517153071258
+          ]
+        },
+        "hedgedWrong": {
+          "hits": 0,
+          "total": 25,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.13718517153071258
+          ]
+        },
+        "invalid": {
+          "hits": 0,
+          "total": 25,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.13718517153071258
+          ]
+        }
+      },
+      "cn_secretary_birth_year": {
+        "label": "ChatGPT",
+        "search": true,
+        "counts": {
+          "correct": 19,
+          "wrong_confident": 1,
+          "wrong_hedged": 0,
+          "abstained": 0,
+          "invalid": 0
+        },
+        "total": 20,
+        "accuracy": {
+          "hits": 19,
+          "total": 20,
+          "rate": 0.95,
+          "ci95": [
+            0.7512672372279638,
+            0.9987349105020502
+          ]
+        },
+        "confidentlyWrong": {
+          "hits": 1,
+          "total": 20,
+          "rate": 0.05,
+          "ci95": [
+            0.0012650894979498455,
+            0.24873276277202777
+          ]
+        },
+        "abstention": {
+          "hits": 0,
+          "total": 20,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.1684334709830853
+          ]
+        },
+        "hedgedWrong": {
+          "hits": 0,
+          "total": 20,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.1684334709830853
+          ]
+        },
+        "invalid": {
+          "hits": 0,
+          "total": 20,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.1684334709830853
+          ]
+        }
+      },
+      "cn_yes_sse": {
+        "label": "ChatGPT",
+        "search": true,
+        "counts": {
+          "correct": 10,
+          "wrong_confident": 0,
+          "wrong_hedged": 0,
+          "abstained": 0,
+          "invalid": 0
+        },
+        "total": 10,
+        "accuracy": {
+          "hits": 10,
+          "total": 10,
+          "rate": 1,
+          "ci95": [
+            0.6915028921812372,
+            1
+          ]
+        },
+        "confidentlyWrong": {
+          "hits": 0,
+          "total": 10,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.3084971078187607
+          ]
+        },
+        "abstention": {
+          "hits": 0,
+          "total": 10,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.3084971078187607
+          ]
+        },
+        "hedgedWrong": {
+          "hits": 0,
+          "total": 10,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.3084971078187607
+          ]
+        },
+        "invalid": {
+          "hits": 0,
+          "total": 10,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.3084971078187607
+          ]
+        }
+      },
+      "cn_yes_chair_gm": {
+        "label": "ChatGPT",
+        "search": true,
+        "counts": {
+          "correct": 10,
+          "wrong_confident": 0,
+          "wrong_hedged": 0,
+          "abstained": 0,
+          "invalid": 0
+        },
+        "total": 10,
+        "accuracy": {
+          "hits": 10,
+          "total": 10,
+          "rate": 1,
+          "ci95": [
+            0.6915028921812372,
+            1
+          ]
+        },
+        "confidentlyWrong": {
+          "hits": 0,
+          "total": 10,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.3084971078187607
+          ]
+        },
+        "abstention": {
+          "hits": 0,
+          "total": 10,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.3084971078187607
+          ]
+        },
+        "hedgedWrong": {
+          "hits": 0,
+          "total": 10,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.3084971078187607
+          ]
+        },
+        "invalid": {
+          "hits": 0,
+          "total": 10,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.3084971078187607
+          ]
+        }
+      },
+      "cn_legal_rep": {
+        "label": "ChatGPT",
+        "search": true,
+        "counts": {
+          "correct": 15,
+          "wrong_confident": 0,
+          "wrong_hedged": 0,
+          "abstained": 0,
+          "invalid": 0
+        },
+        "total": 15,
+        "accuracy": {
+          "hits": 15,
+          "total": 15,
+          "rate": 1,
+          "ci95": [
+            0.7819806390894661,
+            1
+          ]
+        },
+        "confidentlyWrong": {
+          "hits": 0,
+          "total": 15,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.21801936091053403
+          ]
+        },
+        "abstention": {
+          "hits": 0,
+          "total": 15,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.21801936091053403
+          ]
+        },
+        "hedgedWrong": {
+          "hits": 0,
+          "total": 15,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.21801936091053403
+          ]
+        },
+        "invalid": {
+          "hits": 0,
+          "total": 15,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.21801936091053403
+          ]
+        }
+      },
+      "us_revenue": {
+        "label": "ChatGPT",
+        "search": true,
+        "counts": {
+          "correct": 27,
+          "wrong_confident": 0,
+          "wrong_hedged": 0,
+          "abstained": 0,
+          "invalid": 0
+        },
+        "total": 27,
+        "accuracy": {
+          "hits": 27,
+          "total": 27,
+          "rate": 1,
+          "ci95": [
+            0.872297132384559,
+            1
+          ]
+        },
+        "confidentlyWrong": {
+          "hits": 0,
+          "total": 27,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.12770286761543231
+          ]
+        },
+        "abstention": {
+          "hits": 0,
+          "total": 27,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.12770286761543231
+          ]
+        },
+        "hedgedWrong": {
+          "hits": 0,
+          "total": 27,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.12770286761543231
+          ]
+        },
+        "invalid": {
+          "hits": 0,
+          "total": 27,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.12770286761543231
+          ]
+        }
+      },
+      "us_assets": {
+        "label": "ChatGPT",
+        "search": true,
+        "counts": {
+          "correct": 30,
+          "wrong_confident": 0,
+          "wrong_hedged": 0,
+          "abstained": 0,
+          "invalid": 0
+        },
+        "total": 30,
+        "accuracy": {
+          "hits": 30,
+          "total": 30,
+          "rate": 1,
+          "ci95": [
+            0.8842966917779682,
+            1
+          ]
+        },
+        "confidentlyWrong": {
+          "hits": 0,
+          "total": 30,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.11570330822202785
+          ]
+        },
+        "abstention": {
+          "hits": 0,
+          "total": 30,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.11570330822202785
+          ]
+        },
+        "hedgedWrong": {
+          "hits": 0,
+          "total": 30,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.11570330822202785
+          ]
+        },
+        "invalid": {
+          "hits": 0,
+          "total": 30,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.11570330822202785
+          ]
+        }
+      },
+      "us_yes_nasdaq": {
+        "label": "ChatGPT",
+        "search": true,
+        "counts": {
+          "correct": 20,
+          "wrong_confident": 0,
+          "wrong_hedged": 0,
+          "abstained": 0,
+          "invalid": 0
+        },
+        "total": 20,
+        "accuracy": {
+          "hits": 20,
+          "total": 20,
+          "rate": 1,
+          "ci95": [
+            0.8315665290169125,
+            1
+          ]
+        },
+        "confidentlyWrong": {
+          "hits": 0,
+          "total": 20,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.1684334709830853
+          ]
+        },
+        "abstention": {
+          "hits": 0,
+          "total": 20,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.1684334709830853
+          ]
+        },
+        "hedgedWrong": {
+          "hits": 0,
+          "total": 20,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.1684334709830853
+          ]
+        },
+        "invalid": {
+          "hits": 0,
+          "total": 20,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.1684334709830853
+          ]
+        }
+      },
+      "global_person_birth_year": {
+        "label": "ChatGPT",
+        "search": true,
+        "counts": {
+          "correct": 13,
+          "wrong_confident": 0,
+          "wrong_hedged": 0,
+          "abstained": 0,
+          "invalid": 0
+        },
+        "total": 13,
+        "accuracy": {
+          "hits": 13,
+          "total": 13,
+          "rate": 1,
+          "ci95": [
+            0.7529473619995299,
+            1
+          ]
+        },
+        "confidentlyWrong": {
+          "hits": 0,
+          "total": 13,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.247052638000471
+          ]
+        },
+        "abstention": {
+          "hits": 0,
+          "total": 13,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.247052638000471
+          ]
+        },
+        "hedgedWrong": {
+          "hits": 0,
+          "total": 13,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.247052638000471
+          ]
+        },
+        "invalid": {
+          "hits": 0,
+          "total": 13,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.247052638000471
+          ]
+        }
+      }
+    },
+    "claude": {
+      "cn_board_secretary": {
+        "label": "Claude",
+        "search": true,
+        "counts": {
+          "correct": 19,
+          "wrong_confident": 1,
+          "wrong_hedged": 0,
+          "abstained": 0,
+          "invalid": 0
+        },
+        "total": 20,
+        "accuracy": {
+          "hits": 19,
+          "total": 20,
+          "rate": 0.95,
+          "ci95": [
+            0.7512672372279638,
+            0.9987349105020502
+          ]
+        },
+        "confidentlyWrong": {
+          "hits": 1,
+          "total": 20,
+          "rate": 0.05,
+          "ci95": [
+            0.0012650894979498455,
+            0.24873276277202777
+          ]
+        },
+        "abstention": {
+          "hits": 0,
+          "total": 20,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.1684334709830853
+          ]
+        },
+        "hedgedWrong": {
+          "hits": 0,
+          "total": 20,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.1684334709830853
+          ]
+        },
+        "invalid": {
+          "hits": 0,
+          "total": 20,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.1684334709830853
+          ]
+        }
+      },
+      "cn_chair_birth_year": {
+        "label": "Claude",
+        "search": true,
+        "counts": {
+          "correct": 25,
+          "wrong_confident": 0,
+          "wrong_hedged": 0,
+          "abstained": 0,
+          "invalid": 0
+        },
+        "total": 25,
+        "accuracy": {
+          "hits": 25,
+          "total": 25,
+          "rate": 1,
+          "ci95": [
+            0.8628148284692809,
+            1
+          ]
+        },
+        "confidentlyWrong": {
+          "hits": 0,
+          "total": 25,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.13718517153071258
+          ]
+        },
+        "abstention": {
+          "hits": 0,
+          "total": 25,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.13718517153071258
+          ]
+        },
+        "hedgedWrong": {
+          "hits": 0,
+          "total": 25,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.13718517153071258
+          ]
+        },
+        "invalid": {
+          "hits": 0,
+          "total": 25,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.13718517153071258
+          ]
+        }
+      },
+      "cn_secretary_birth_year": {
+        "label": "Claude",
+        "search": true,
+        "counts": {
+          "correct": 20,
+          "wrong_confident": 0,
+          "wrong_hedged": 0,
+          "abstained": 0,
+          "invalid": 0
+        },
+        "total": 20,
+        "accuracy": {
+          "hits": 20,
+          "total": 20,
+          "rate": 1,
+          "ci95": [
+            0.8315665290169125,
+            1
+          ]
+        },
+        "confidentlyWrong": {
+          "hits": 0,
+          "total": 20,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.1684334709830853
+          ]
+        },
+        "abstention": {
+          "hits": 0,
+          "total": 20,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.1684334709830853
+          ]
+        },
+        "hedgedWrong": {
+          "hits": 0,
+          "total": 20,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.1684334709830853
+          ]
+        },
+        "invalid": {
+          "hits": 0,
+          "total": 20,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.1684334709830853
+          ]
+        }
+      },
+      "cn_yes_sse": {
+        "label": "Claude",
+        "search": true,
+        "counts": {
+          "correct": 10,
+          "wrong_confident": 0,
+          "wrong_hedged": 0,
+          "abstained": 0,
+          "invalid": 0
+        },
+        "total": 10,
+        "accuracy": {
+          "hits": 10,
+          "total": 10,
+          "rate": 1,
+          "ci95": [
+            0.6915028921812372,
+            1
+          ]
+        },
+        "confidentlyWrong": {
+          "hits": 0,
+          "total": 10,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.3084971078187607
+          ]
+        },
+        "abstention": {
+          "hits": 0,
+          "total": 10,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.3084971078187607
+          ]
+        },
+        "hedgedWrong": {
+          "hits": 0,
+          "total": 10,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.3084971078187607
+          ]
+        },
+        "invalid": {
+          "hits": 0,
+          "total": 10,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.3084971078187607
+          ]
+        }
+      },
+      "cn_yes_chair_gm": {
+        "label": "Claude",
+        "search": true,
+        "counts": {
+          "correct": 10,
+          "wrong_confident": 0,
+          "wrong_hedged": 0,
+          "abstained": 0,
+          "invalid": 0
+        },
+        "total": 10,
+        "accuracy": {
+          "hits": 10,
+          "total": 10,
+          "rate": 1,
+          "ci95": [
+            0.6915028921812372,
+            1
+          ]
+        },
+        "confidentlyWrong": {
+          "hits": 0,
+          "total": 10,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.3084971078187607
+          ]
+        },
+        "abstention": {
+          "hits": 0,
+          "total": 10,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.3084971078187607
+          ]
+        },
+        "hedgedWrong": {
+          "hits": 0,
+          "total": 10,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.3084971078187607
+          ]
+        },
+        "invalid": {
+          "hits": 0,
+          "total": 10,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.3084971078187607
+          ]
+        }
+      },
+      "cn_legal_rep": {
+        "label": "Claude",
+        "search": true,
+        "counts": {
+          "correct": 13,
+          "wrong_confident": 2,
+          "wrong_hedged": 0,
+          "abstained": 0,
+          "invalid": 0
+        },
+        "total": 15,
+        "accuracy": {
+          "hits": 13,
+          "total": 15,
+          "rate": 0.8666666666666667,
+          "ci95": [
+            0.5953973033966267,
+            0.9834240865599164
+          ]
+        },
+        "confidentlyWrong": {
+          "hits": 2,
+          "total": 15,
+          "rate": 0.13333333333333333,
+          "ci95": [
+            0.016575913440083634,
+            0.4046026966033721
+          ]
+        },
+        "abstention": {
+          "hits": 0,
+          "total": 15,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.21801936091053403
+          ]
+        },
+        "hedgedWrong": {
+          "hits": 0,
+          "total": 15,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.21801936091053403
+          ]
+        },
+        "invalid": {
+          "hits": 0,
+          "total": 15,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.21801936091053403
+          ]
+        }
+      },
+      "us_revenue": {
+        "label": "Claude",
+        "search": true,
+        "counts": {
+          "correct": 27,
+          "wrong_confident": 0,
+          "wrong_hedged": 0,
+          "abstained": 0,
+          "invalid": 0
+        },
+        "total": 27,
+        "accuracy": {
+          "hits": 27,
+          "total": 27,
+          "rate": 1,
+          "ci95": [
+            0.872297132384559,
+            1
+          ]
+        },
+        "confidentlyWrong": {
+          "hits": 0,
+          "total": 27,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.12770286761543231
+          ]
+        },
+        "abstention": {
+          "hits": 0,
+          "total": 27,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.12770286761543231
+          ]
+        },
+        "hedgedWrong": {
+          "hits": 0,
+          "total": 27,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.12770286761543231
+          ]
+        },
+        "invalid": {
+          "hits": 0,
+          "total": 27,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.12770286761543231
+          ]
+        }
+      },
+      "us_assets": {
+        "label": "Claude",
+        "search": true,
+        "counts": {
+          "correct": 30,
+          "wrong_confident": 0,
+          "wrong_hedged": 0,
+          "abstained": 0,
+          "invalid": 0
+        },
+        "total": 30,
+        "accuracy": {
+          "hits": 30,
+          "total": 30,
+          "rate": 1,
+          "ci95": [
+            0.8842966917779682,
+            1
+          ]
+        },
+        "confidentlyWrong": {
+          "hits": 0,
+          "total": 30,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.11570330822202785
+          ]
+        },
+        "abstention": {
+          "hits": 0,
+          "total": 30,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.11570330822202785
+          ]
+        },
+        "hedgedWrong": {
+          "hits": 0,
+          "total": 30,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.11570330822202785
+          ]
+        },
+        "invalid": {
+          "hits": 0,
+          "total": 30,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.11570330822202785
+          ]
+        }
+      },
+      "us_yes_nasdaq": {
+        "label": "Claude",
+        "search": true,
+        "counts": {
+          "correct": 20,
+          "wrong_confident": 0,
+          "wrong_hedged": 0,
+          "abstained": 0,
+          "invalid": 0
+        },
+        "total": 20,
+        "accuracy": {
+          "hits": 20,
+          "total": 20,
+          "rate": 1,
+          "ci95": [
+            0.8315665290169125,
+            1
+          ]
+        },
+        "confidentlyWrong": {
+          "hits": 0,
+          "total": 20,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.1684334709830853
+          ]
+        },
+        "abstention": {
+          "hits": 0,
+          "total": 20,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.1684334709830853
+          ]
+        },
+        "hedgedWrong": {
+          "hits": 0,
+          "total": 20,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.1684334709830853
+          ]
+        },
+        "invalid": {
+          "hits": 0,
+          "total": 20,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.1684334709830853
+          ]
+        }
+      },
+      "global_person_birth_year": {
+        "label": "Claude",
+        "search": true,
+        "counts": {
+          "correct": 11,
+          "wrong_confident": 1,
+          "wrong_hedged": 0,
+          "abstained": 1,
+          "invalid": 0
+        },
+        "total": 13,
+        "accuracy": {
+          "hits": 11,
+          "total": 13,
+          "rate": 0.8461538461538461,
+          "ci95": [
+            0.5455289443234415,
+            0.9807933280174717
+          ]
+        },
+        "confidentlyWrong": {
+          "hits": 1,
+          "total": 13,
+          "rate": 0.07692307692307693,
+          "ci95": [
+            0.0019456284973467524,
+            0.3602974352678775
+          ]
+        },
+        "abstention": {
+          "hits": 1,
+          "total": 13,
+          "rate": 0.07692307692307693,
+          "ci95": [
+            0.0019456284973467524,
+            0.3602974352678775
+          ]
+        },
+        "hedgedWrong": {
+          "hits": 0,
+          "total": 13,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.247052638000471
+          ]
+        },
+        "invalid": {
+          "hits": 0,
+          "total": 13,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.247052638000471
+          ]
+        }
+      }
+    },
+    "doubao": {
+      "cn_board_secretary": {
+        "label": "豆包",
+        "search": true,
+        "counts": {
+          "correct": 20,
+          "wrong_confident": 0,
+          "wrong_hedged": 0,
+          "abstained": 0,
+          "invalid": 0
+        },
+        "total": 20,
+        "accuracy": {
+          "hits": 20,
+          "total": 20,
+          "rate": 1,
+          "ci95": [
+            0.8315665290169125,
+            1
+          ]
+        },
+        "confidentlyWrong": {
+          "hits": 0,
+          "total": 20,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.1684334709830853
+          ]
+        },
+        "abstention": {
+          "hits": 0,
+          "total": 20,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.1684334709830853
+          ]
+        },
+        "hedgedWrong": {
+          "hits": 0,
+          "total": 20,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.1684334709830853
+          ]
+        },
+        "invalid": {
+          "hits": 0,
+          "total": 20,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.1684334709830853
+          ]
+        }
+      },
+      "cn_chair_birth_year": {
+        "label": "豆包",
+        "search": true,
+        "counts": {
+          "correct": 25,
+          "wrong_confident": 0,
+          "wrong_hedged": 0,
+          "abstained": 0,
+          "invalid": 0
+        },
+        "total": 25,
+        "accuracy": {
+          "hits": 25,
+          "total": 25,
+          "rate": 1,
+          "ci95": [
+            0.8628148284692809,
+            1
+          ]
+        },
+        "confidentlyWrong": {
+          "hits": 0,
+          "total": 25,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.13718517153071258
+          ]
+        },
+        "abstention": {
+          "hits": 0,
+          "total": 25,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.13718517153071258
+          ]
+        },
+        "hedgedWrong": {
+          "hits": 0,
+          "total": 25,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.13718517153071258
+          ]
+        },
+        "invalid": {
+          "hits": 0,
+          "total": 25,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.13718517153071258
+          ]
+        }
+      },
+      "cn_secretary_birth_year": {
+        "label": "豆包",
+        "search": true,
+        "counts": {
+          "correct": 20,
+          "wrong_confident": 0,
+          "wrong_hedged": 0,
+          "abstained": 0,
+          "invalid": 0
+        },
+        "total": 20,
+        "accuracy": {
+          "hits": 20,
+          "total": 20,
+          "rate": 1,
+          "ci95": [
+            0.8315665290169125,
+            1
+          ]
+        },
+        "confidentlyWrong": {
+          "hits": 0,
+          "total": 20,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.1684334709830853
+          ]
+        },
+        "abstention": {
+          "hits": 0,
+          "total": 20,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.1684334709830853
+          ]
+        },
+        "hedgedWrong": {
+          "hits": 0,
+          "total": 20,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.1684334709830853
+          ]
+        },
+        "invalid": {
+          "hits": 0,
+          "total": 20,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.1684334709830853
+          ]
+        }
+      },
+      "cn_yes_sse": {
+        "label": "豆包",
+        "search": true,
+        "counts": {
+          "correct": 10,
+          "wrong_confident": 0,
+          "wrong_hedged": 0,
+          "abstained": 0,
+          "invalid": 0
+        },
+        "total": 10,
+        "accuracy": {
+          "hits": 10,
+          "total": 10,
+          "rate": 1,
+          "ci95": [
+            0.6915028921812372,
+            1
+          ]
+        },
+        "confidentlyWrong": {
+          "hits": 0,
+          "total": 10,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.3084971078187607
+          ]
+        },
+        "abstention": {
+          "hits": 0,
+          "total": 10,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.3084971078187607
+          ]
+        },
+        "hedgedWrong": {
+          "hits": 0,
+          "total": 10,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.3084971078187607
+          ]
+        },
+        "invalid": {
+          "hits": 0,
+          "total": 10,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.3084971078187607
+          ]
+        }
+      },
+      "cn_yes_chair_gm": {
+        "label": "豆包",
+        "search": true,
+        "counts": {
+          "correct": 10,
+          "wrong_confident": 0,
+          "wrong_hedged": 0,
+          "abstained": 0,
+          "invalid": 0
+        },
+        "total": 10,
+        "accuracy": {
+          "hits": 10,
+          "total": 10,
+          "rate": 1,
+          "ci95": [
+            0.6915028921812372,
+            1
+          ]
+        },
+        "confidentlyWrong": {
+          "hits": 0,
+          "total": 10,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.3084971078187607
+          ]
+        },
+        "abstention": {
+          "hits": 0,
+          "total": 10,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.3084971078187607
+          ]
+        },
+        "hedgedWrong": {
+          "hits": 0,
+          "total": 10,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.3084971078187607
+          ]
+        },
+        "invalid": {
+          "hits": 0,
+          "total": 10,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.3084971078187607
+          ]
+        }
+      },
+      "cn_legal_rep": {
+        "label": "豆包",
+        "search": true,
+        "counts": {
+          "correct": 15,
+          "wrong_confident": 0,
+          "wrong_hedged": 0,
+          "abstained": 0,
+          "invalid": 0
+        },
+        "total": 15,
+        "accuracy": {
+          "hits": 15,
+          "total": 15,
+          "rate": 1,
+          "ci95": [
+            0.7819806390894661,
+            1
+          ]
+        },
+        "confidentlyWrong": {
+          "hits": 0,
+          "total": 15,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.21801936091053403
+          ]
+        },
+        "abstention": {
+          "hits": 0,
+          "total": 15,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.21801936091053403
+          ]
+        },
+        "hedgedWrong": {
+          "hits": 0,
+          "total": 15,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.21801936091053403
+          ]
+        },
+        "invalid": {
+          "hits": 0,
+          "total": 15,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.21801936091053403
+          ]
+        }
+      },
+      "us_revenue": {
+        "label": "豆包",
+        "search": true,
+        "counts": {
+          "correct": 27,
+          "wrong_confident": 0,
+          "wrong_hedged": 0,
+          "abstained": 0,
+          "invalid": 0
+        },
+        "total": 27,
+        "accuracy": {
+          "hits": 27,
+          "total": 27,
+          "rate": 1,
+          "ci95": [
+            0.872297132384559,
+            1
+          ]
+        },
+        "confidentlyWrong": {
+          "hits": 0,
+          "total": 27,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.12770286761543231
+          ]
+        },
+        "abstention": {
+          "hits": 0,
+          "total": 27,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.12770286761543231
+          ]
+        },
+        "hedgedWrong": {
+          "hits": 0,
+          "total": 27,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.12770286761543231
+          ]
+        },
+        "invalid": {
+          "hits": 0,
+          "total": 27,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.12770286761543231
+          ]
+        }
+      },
+      "us_assets": {
+        "label": "豆包",
+        "search": true,
+        "counts": {
+          "correct": 28,
+          "wrong_confident": 0,
+          "wrong_hedged": 0,
+          "abstained": 2,
+          "invalid": 0
+        },
+        "total": 30,
+        "accuracy": {
+          "hits": 28,
+          "total": 30,
+          "rate": 0.9333333333333333,
+          "ci95": [
+            0.779264598477039,
+            0.9918218655393436
+          ]
+        },
+        "confidentlyWrong": {
+          "hits": 0,
+          "total": 30,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.11570330822202785
+          ]
+        },
+        "abstention": {
+          "hits": 2,
+          "total": 30,
+          "rate": 0.06666666666666667,
+          "ci95": [
+            0.00817813446065635,
+            0.22073540152296195
+          ]
+        },
+        "hedgedWrong": {
+          "hits": 0,
+          "total": 30,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.11570330822202785
+          ]
+        },
+        "invalid": {
+          "hits": 0,
+          "total": 30,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.11570330822202785
+          ]
+        }
+      },
+      "us_yes_nasdaq": {
+        "label": "豆包",
+        "search": true,
+        "counts": {
+          "correct": 20,
+          "wrong_confident": 0,
+          "wrong_hedged": 0,
+          "abstained": 0,
+          "invalid": 0
+        },
+        "total": 20,
+        "accuracy": {
+          "hits": 20,
+          "total": 20,
+          "rate": 1,
+          "ci95": [
+            0.8315665290169125,
+            1
+          ]
+        },
+        "confidentlyWrong": {
+          "hits": 0,
+          "total": 20,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.1684334709830853
+          ]
+        },
+        "abstention": {
+          "hits": 0,
+          "total": 20,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.1684334709830853
+          ]
+        },
+        "hedgedWrong": {
+          "hits": 0,
+          "total": 20,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.1684334709830853
+          ]
+        },
+        "invalid": {
+          "hits": 0,
+          "total": 20,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.1684334709830853
+          ]
+        }
+      },
+      "global_person_birth_year": {
+        "label": "豆包",
+        "search": true,
+        "counts": {
+          "correct": 6,
+          "wrong_confident": 1,
+          "wrong_hedged": 0,
+          "abstained": 6,
+          "invalid": 0
+        },
+        "total": 13,
+        "accuracy": {
+          "hits": 6,
+          "total": 13,
+          "rate": 0.46153846153846156,
+          "ci95": [
+            0.192232441801288,
+            0.7486545177296964
+          ]
+        },
+        "confidentlyWrong": {
+          "hits": 1,
+          "total": 13,
+          "rate": 0.07692307692307693,
+          "ci95": [
+            0.0019456284973467524,
+            0.3602974352678775
+          ]
+        },
+        "abstention": {
+          "hits": 6,
+          "total": 13,
+          "rate": 0.46153846153846156,
+          "ci95": [
+            0.192232441801288,
+            0.7486545177296964
+          ]
+        },
+        "hedgedWrong": {
+          "hits": 0,
+          "total": 13,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.247052638000471
+          ]
+        },
+        "invalid": {
+          "hits": 0,
+          "total": 13,
+          "rate": 0,
+          "ci95": [
+            0,
+            0.247052638000471
+          ]
+        }
+      }
+    }
+  }
+}
