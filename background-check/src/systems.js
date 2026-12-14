@@ -72,7 +72,7 @@ export const SYSTEMS = {
       const threadId = `bench-bg-${runId}-${item.id}`
       const response = await fetch(`${keys.marsOrigin}/api/chat`, { method: 'POST', signal: AbortSignal.timeout(TIMEOUT_MS),
         headers: { authorization: `Bearer ${await keys.marsToken()}`, accept: 'text/event-stream', 'content-type': 'application/json' },
-        body: JSON.stringify({ threadId, message: prompt, timeZone: 'Asia/Singapore', chatModel: 'flare', reasoningLevel: 'light' }) })
+        body: JSON.stringify({ threadId, message: prompt, timeZone: 'Asia/Singapore', chatModel: 'flare', reasoningLevel: 'light', resumable: true }) })
       if (!response.ok) throw new Error(`HTTP ${response.status} ${(await response.text()).slice(0, 200)}`)
       return { ...parseMarsStream(await response.text()), threadId, model: this.model }
     },
